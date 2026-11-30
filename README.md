@@ -41,6 +41,7 @@ People, including developers, designers, scientists and others, create awesome t
 
 - [Albumarium](http://albumarium.com/) "The best place to find & share beautiful images."
 - [The Stocks](http://thestocks.im/) "The best royalty free stock photos are delivered now along with videos, audios, icons, fonts and colors."
+- [CreatorStock](https://creatorstock.io/) "Curated authentic vertical (9:16) stock video and UGC footage for creators, designers and mobile video campaigns."
 - [Polayoutu](http://www.polayoutu.com/collections) is community of photographers based in China who contribute photos under the Creative Common Zero License. 🌟
 - [Illusion](http://illusion.scene360.com/)
 - [Baubauhaus](http://www.baubauhaus.com/) feed your daily need of design, illustration, photography, fashion and of all else art-related.
