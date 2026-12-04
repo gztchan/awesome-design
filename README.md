@@ -210,6 +210,8 @@ No need to mention the author.
 - [Gravit](https://www.gravit.io/) End-to-end web-based design platform.
 - [Taskade](https://www.taskade.com/) Collaborate with clients on the same page visually with team tasks, notes and meeting agendas.
 - [Framer X](https://framer.com/) Design tool for creating interactive designs, interfaces and animations.
+- [500Toolbox](https://www.500toolbox.com/) Free online design tools including an AI background remover, image compressor and converter, and colour tools. No signup.
+
 
 ## Prototyping
 
