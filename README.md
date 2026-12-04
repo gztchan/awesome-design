@@ -116,6 +116,7 @@ No need to mention the author.
 
 - [macOS Icon Gallery](http://macosicongallery.com/)
 - [icon54](https://icon54.com)
+- [Icondusk](https://icondusk.com) Free icons for websites, apps and presentations. Free SVG and PNG icons, free for commercial use, no signup and no attribution required.
 - [icons8](https://icons8.com/)
 - [Iconfinder](https://www.iconfinder.com/) provides high-quality icons to millions of creative professionals.
 - [icon dock](http://icondock.com/)
