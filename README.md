@@ -76,6 +76,7 @@ No need to mention the author.
 - [Stocksy](https://www.stocksy.com) is home to a highly curated collection of royalty-free stock photography and video footage that is beautiful, distinctive, and highly usable.
 - [butdoesitfloat](http://butdoesitfloat.com/)
 - [AllTheFreeStock](http://allthefreestock.com/)
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) Free public-domain (CC0 1.0) library of 8,500+ downloadable 3D GLB models across 38 categories for commercial and personal design projects, with no signup or attribution required.
 - [UI Faces](https://uifaces.co/) UI Faces aggregates thousands of avatars which you can carefully filter to create your perfect personas or just generate random avatars.
 
 ## Color
