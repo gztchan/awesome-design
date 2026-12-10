@@ -111,6 +111,7 @@ No need to mention the author.
 - [Chinese Colors](http://zhongguose.com) is a collection of Chinese traditional colors.
 - [Gradienta](https://gradienta.io/) Multicolor CSS Gradients, JPG Downloads, 100% Free!
 - [Veranda Color](https://verandacolor.com) Browse color palettes made by other designers, generate and submit your own.
+- [WCAG Brand Contrast Matrix](https://colorharmonyguide.com/resources/practical-guides/wcag-text-contrast-matrix-for-multiple-brand-colors.html) Tests text contrast across pairs in a four-color palette and exports CSS or Tailwind tokens.
 
 ## Icon and Logo
 
