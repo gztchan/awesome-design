@@ -210,6 +210,7 @@ No need to mention the author.
 - [Gravit](https://www.gravit.io/) End-to-end web-based design platform.
 - [Taskade](https://www.taskade.com/) Collaborate with clients on the same page visually with team tasks, notes and meeting agendas.
 - [Framer X](https://framer.com/) Design tool for creating interactive designs, interfaces and animations.
+- [Awesome UI/UX Tools](https://github.com/aasavchauhan/awesome-design-tools) A community-maintained directory of 157 UI/UX design tools with per-entry Free/Paid pricing labels, covering prototyping, color, typography, accessibility, AI design, and developer handoff.
 
 ## Prototyping
 
