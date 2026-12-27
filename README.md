@@ -89,6 +89,7 @@ No need to mention the author.
 - [The Day's Color](http://www.thedayscolor.com/) is to find colorful inspiration from things that surround us. Daily.
 - [Color Claim](http://colorclaim.tumblr.com/)
 - [Color Hunt](http://colorhunt.co/) is a free and open platform for color inspiration with thousands of trendy hand-picked color palettes.
+- [Color Mix Game](https://colormixgame.com) Free browser game for practicing color mixing and matching. No sign-up needed.
 - [CSS Colours Name](http://colours.neilorangepeel.com/)
 - [rgb.to](http://rgb.to/)
 - [Color Code](http://www.colourco.de/)
