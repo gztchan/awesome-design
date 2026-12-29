@@ -82,7 +82,6 @@ No need to mention the author.
 ## Color
 
 - [Coolors](https://coolors.co/) The super fast color schemes generator!
-- 
 - [Colordot](https://color.hailpixel.com/)
 - [Brand Colors](https://brandcolors.net/) The biggest collection of official brand color codes around.
 - [Material Design Palette](https://www.materialpalette.com/)
