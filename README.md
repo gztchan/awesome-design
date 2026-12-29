@@ -77,10 +77,12 @@ No need to mention the author.
 - [butdoesitfloat](http://butdoesitfloat.com/)
 - [AllTheFreeStock](http://allthefreestock.com/)
 - [UI Faces](https://uifaces.co/) UI Faces aggregates thousands of avatars which you can carefully filter to create your perfect personas or just generate random avatars.
+- [File For Freelance](https://freedl.pages.dev/) Free downloads of design elements, templates, freeware and code (small number of premium items; check each item's license).
 
 ## Color
 
 - [Coolors](https://coolors.co/) The super fast color schemes generator!
+- 
 - [Colordot](https://color.hailpixel.com/)
 - [Brand Colors](https://brandcolors.net/) The biggest collection of official brand color codes around.
 - [Material Design Palette](https://www.materialpalette.com/)
